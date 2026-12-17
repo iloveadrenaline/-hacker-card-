@@ -1,6 +1,10 @@
 # <hacker-card/>
-
+---
 A nfc bussines card made for day 3 of Hack Club's Advent Program ( #advent )
+
+
+
+---
 <img width="1098" height="643" alt="Captură de ecran 2026-12-17 214454" src="https://github.com/user-attachments/assets/2c7b3acc-ea90-46d7-9cc0-683acea344c5" />
 
 
@@ -32,9 +36,6 @@ This project is released under the MIT License -- see in the repo
 
 ## Credits
 
-- Built for [Hack Club's Hackpad](https://hackpad.hackclub.com) YSWS program
-- MX switch / XIAO / SK6812 footprints from the Hackpad KiCad starter library
+- Built for [Hack Club's Advent](https://advent.hackclub.com) YSWS program
 - Designed by [iloveadrenaline](https://github.com/iloveadrenaline)
-- The KMK software was made with minimal use of Antrophic Claude
-  Peace out
-- Honorable mention to [Tensor](https://github.com/TensorSwe) , he guided me and made this project a reality
+
